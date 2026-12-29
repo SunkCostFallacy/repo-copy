@@ -1,4 +1,4 @@
-FROM node:19.9.0-buster-slim@sha256:b7575f4bf0b6c5e2eba4fdf3b80e61a2d6ee3ce34b00fef819ffb4430a00962b 
+FROM node:20.15.0-buster-slim@sha256:b5c14e85662c43b8c86a3a88259a34f0071474ad0a029ecb4ec39bbea588b030 
 
 WORKDIR /app
 COPY package.json ./
